@@ -1,0 +1,23 @@
+{
+	"name": "raagaah",
+	"version": "1.0.0",
+	"description": "A package containing my custom CSS",
+	"main": "style.css",
+	"files": [
+		"colors.css",
+		"layout.css",
+		"typography.css"
+	],
+	"keywords": [
+		"css",
+		"styles",
+		"theme"
+	],
+	"type": "module",
+	"devDependencies": {
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	}
+}

@@ -1,0 +1,336 @@
+@import "tailwindcss";
+
+@theme inline {
+	--color-background-1: var(--system-background-primary);
+	--color-background-2: var(--system-background-secondary);
+	--color-background-3: var(--system-background-tertiary);
+
+	--color-elevated-background-1: var(--elevated-background-primary);
+	--color-elevated-background-2: var(--elevated-background-secondary);
+	--color-elevated-background-3: var(--elevated-background-tertiary);
+
+	--color-grouped-background-1: var(--grouped-background-primary);
+	--color-grouped-background-2: var(--grouped-background-secondary);
+	--color-grouped-background-3: var(--grouped-background-tertiary);
+
+	--color-elevated-grouped-1: var(--elevated-grouped-primary);
+	--color-elevated-grouped-2: var(--elevated-grouped-secondary);
+	--color-elevated-grouped-3: var(--elevated-grouped-tertiary);
+
+	--color-fill-1: var(--fill-primary);
+	--color-fill-2: var(--fill-secondary);
+	--color-fill-3: var(--fill-tertiary);
+	--color-fill-4: var(--fill-quaternary);
+
+	--color-label-1: var(--label-primary);
+	--color-label-2: var(--label-secondary);
+	--color-label-3: var(--label-tertiary);
+	--color-label-4: var(--label-quaternary);
+
+	--color-inverted-label-1: var(--inverted-label-primary);
+	--color-inverted-label-2: var(--inverted-label-secondary);
+
+	--color-separator: var(--separator);
+	--color-separator-opaque: var(--separator-opaque);
+}
+
+:root {
+	--system-background-primary: oklch(1 0 0);
+	--system-background-secondary: oklch(0.98 0 0);
+	--system-background-tertiary: oklch(1 0 0);
+
+	--elevated-background-primary: oklch(1 0 0);
+	--elevated-background-secondary: oklch(0.98 0 0);
+	--elevated-background-tertiary: oklch(1 0 0);
+
+	--grouped-background-primary: oklch(0.98 0 0);
+	--grouped-background-secondary: oklch(1 0 0);
+	--grouped-background-tertiary: oklch(0.98 0 0);
+
+	--elevated-grouped-primary: oklch(1 0 0);
+	--elevated-grouped-secondary: oklch(0.98 0 0);
+	--elevated-grouped-tertiary: oklch(1 0 0);
+
+	--fill-primary: oklch(0.55 0 0 / 0.2);
+	--fill-secondary: oklch(0.55 0 0 / 0.16);
+	--fill-tertiary: oklch(0.55 0 0 / 0.12);
+	--fill-quaternary: oklch(0.55 0 0 / 0.08);
+
+	--label-primary: oklch(0 0 0);
+	--label-secondary: oklch(0 0 0 / 0.6);
+	--label-tertiary: oklch(0 0 0 / 0.3);
+	--label-quaternary: oklch(0 0 0 / 0.18);
+
+	--inverted-label-primary: oklch(1 0 0 / 0.6);
+	--inverted-label-secondary: oklch(1 0 0);
+
+	--separator: oklch(0 0 0 / 0.2);
+	--separator-opaque: oklch(0.85 0 0);
+}
+
+.dark {
+	--system-background-primary: oklch(0 0 0);
+	--system-background-secondary: oklch(0.18 0 0);
+	--system-background-tertiary: oklch(0.25 0 0);
+
+	--elevated-background-primary: oklch(0.18 0 0);
+	--elevated-background-secondary: oklch(0.25 0 0);
+	--elevated-background-tertiary: oklch(0.3 0 0);
+
+	--grouped-background-primary: oklch(0 0 0);
+	--grouped-background-secondary: oklch(0.18 0 0);
+	--grouped-background-tertiary: oklch(0.25 0 0);
+
+	--elevated-grouped-primary: oklch(0.18 0 0);
+	--elevated-grouped-secondary: oklch(0.25 0 0);
+	--elevated-grouped-tertiary: oklch(0.3 0 0);
+
+	--fill-primary: oklch(0.55 0 0 / 0.36);
+	--fill-secondary: oklch(0.55 0 0 / 0.32);
+	--fill-tertiary: oklch(0.55 0 0 / 0.24);
+	--fill-quaternary: oklch(0.55 0 0 / 0.18);
+
+	--label-primary: oklch(1 0 0);
+	--label-secondary: oklch(1 0 0 / 0.6);
+	--label-tertiary: oklch(1 0 0 / 0.3);
+	--label-quaternary: oklch(1 0 0 / 0.18);
+
+	--inverted-label-primary: oklch(0.12 0 0);
+	--inverted-label-secondary: oklch(0 0 0 / 0.6);
+
+	--separator: oklch(1 0 0 / 0.15);
+	--separator-opaque: oklch(0.35 0 0);
+}
+
+@theme inline {
+	/* Dynamic Status & Semantic Colors */
+	--color-status-online: var(--status-online);
+	--color-status-away: var(--status-away);
+	--color-status-busy: var(--status-busy);
+	--color-status-focus: var(--status-focus);
+	--color-status-typing: var(--status-typing);
+
+	--color-state-error: var(--state-error);
+	--color-state-success: var(--state-success);
+	--color-state-warning: var(--state-warning);
+	--color-state-info: var(--state-info);
+	--color-state-pending: var(--state-pending);
+
+	--color-link: var(--link);
+	--color-link-visted: var(--link-visited);
+	--color-link-external: var(--link-external);
+	--color-link-external-visited: var(--link-external-visited);
+	--color-interactive-pressed: var(--pressed-overlay);
+	--color-interactive-selected: var(--selected-bg);
+
+	--color-placeholder: var(--placeholder);
+	--color-text-disabled: var(--text-disabled);
+	--color-focus-ring: var(--focus-ring);
+
+	/* System Grays */
+	--color-system-gray-1: var(--system-gray-1);
+	--color-system-gray-2: var(--system-gray-2);
+	--color-system-gray-3: var(--system-gray-3);
+	--color-system-gray-4: var(--system-gray-4);
+	--color-system-gray-5: var(--system-gray-5);
+	--color-system-gray-6: var(--system-gray-6);
+}
+
+:root {
+	/* Messaging & Presence */
+	--status-online: oklch(0.7 0.18 145);
+	--status-away: oklch(0.85 0.18 85);
+	--status-busy: oklch(0.6 0.2 25);
+	--status-focus: oklch(0.55 0.15 280);
+	--status-typing: oklch(0.7 0 0 / 0.4);
+
+	/* Semantic Feedback */
+	--state-error: oklch(0.62 0.22 25);
+	--state-success: oklch(0.65 0.2 145);
+	--state-warning: oklch(0.82 0.18 85);
+	--state-info: oklch(0.6 0.18 250);
+	--state-pending: oklch(0.75 0.1 200 / 0.5);
+
+	/* Interactivity */
+	--link: oklch(0.55 0.2 250);
+	--link-visited: oklch(0.55 0.2 280);
+	--link-external: oklch(0.5 0.15 260);
+	--link-external-visited: oklch(0.5 0.15 290);
+	--pressed-overlay: oklch(0 0 0 / 0.1);
+	--selected-bg: oklch(0.55 0.2 250 / 0.2);
+	--focus-ring: oklch(0.55 0.2 250 / 0.5);
+
+	/* Inputs & Labels */
+	--placeholder: oklch(0 0 0 / 0.3);
+	--text-disabled: oklch(0 0 0 / 0.25);
+
+	/* System Gray Scale */
+	--system-gray-1: oklch(0.55 0 0);
+	--system-gray-2: oklch(0.68 0.01 0);
+	--system-gray-3: oklch(0.78 0.01 0);
+	--system-gray-4: oklch(0.85 0.01 0);
+	--system-gray-5: oklch(0.92 0.01 0);
+	--system-gray-6: oklch(0.96 0.01 0);
+}
+
+.dark {
+	/* Messaging & Presence */
+	--status-online: oklch(0.75 0.18 145);
+	--status-away: oklch(0.88 0.18 85);
+	--status-busy: oklch(0.65 0.22 25);
+	--status-focus: oklch(0.65 0.18 280);
+	--status-typing: oklch(1 0 0 / 0.3);
+
+	/* Semantic Feedback */
+	--state-error: oklch(0.65 0.22 25);
+	--state-success: oklch(0.7 0.2 145);
+	--state-warning: oklch(0.85 0.18 85);
+	--state-info: oklch(0.65 0.18 250);
+	--state-pending: oklch(0.4 0.1 200 / 0.4);
+
+	/* Interactivity */
+	--link: oklch(0.65 0.18 250);
+	--link-external: oklch(0.7 0.15 260);
+	--link-visted: oklch(0.65 0.18 280);
+	--link-external-visited: oklch(0.7 0.15 290);
+	--pressed-overlay: oklch(1 0 0 / 0.1);
+	--selected-bg: oklch(0.65 0.18 250 / 0.3);
+	--focus-ring: oklch(0.65 0.18 250 / 0.6);
+
+	/* Inputs & Labels */
+	--placeholder: oklch(1 0 0 / 0.3);
+	--text-disabled: oklch(1 0 0 / 0.25);
+
+	/* System Gray Scale */
+	--system-gray-1: oklch(0.6 0 0);
+	--system-gray-2: oklch(0.45 0.01 0);
+	--system-gray-3: oklch(0.35 0.01 0);
+	--system-gray-4: oklch(0.28 0.01 0);
+	--system-gray-5: oklch(0.2 0.01 0);
+	--system-gray-6: oklch(0.12 0.01 0);
+}
+
+::selection {
+	background-color: oklch(0.65 0.2 10 / 0.2); /* your --selected-bg */
+	color: inherit; /* keeps the text color readable */
+}
+
+:focus-visible {
+	outline: 2px solid oklch(0.65 0.18 250 / 0.6); /* your --focus-ring */
+	outline-offset: 2px;
+}
+
+/* Applies to all elements */
+* {
+	scrollbar-width: thin; /* Firefox */
+	scrollbar-color: oklch(0.65 0 250 / 0.6) transparent; /* thumb + track */
+}
+
+/* Chrome, Edge, Safari */
+*::-webkit-scrollbar {
+	width: 8px;
+	height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+	background: oklch(0.65 0 0 / 0);
+	border-radius: 10px;
+	border: 2px solid transparent; /* creates padding effect */
+	background-clip: content-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+	background: oklch(0.68 0 0 / 0.8);
+}
+
+*::-webkit-scrollbar-corner {
+	background: transparent;
+}
+
+:root {
+	--pop-red: oklch(55% 0.25 25); /* Electric Red */
+	--pop-vermilion: oklch(60% 0.24 35); /* Red-Orange */
+	--pop-orange: oklch(65% 0.23 50); /* Bright Orange */
+	--pop-amber: oklch(75% 0.2 70); /* Golden Amber */
+	--pop-yellow: oklch(85% 0.2 90); /* High-Vis Yellow */
+	--pop-lime: oklch(75% 0.22 130); /* Acid Lime */
+	--pop-green: oklch(60% 0.22 150); /* Vivid Green */
+	--pop-mint: oklch(70% 0.18 170); /* Neo Mint */
+	--pop-teal: oklch(60% 0.18 190); /* Jewel Teal */
+	--pop-cyan: oklch(65% 0.18 220); /* Electric Cyan */
+	--pop-sky: oklch(65% 0.2 250); /* Azure */
+	--pop-blue: oklch(55% 0.25 270); /* Hyper Blue */
+	--pop-indigo: oklch(50% 0.25 290); /* Deep Indigo */
+	--pop-purple: oklch(55% 0.26 320); /* Ultraviolet */
+	--pop-pink: oklch(60% 0.26 340); /* Hot Pink */
+}
+
+.dark {
+	--pop-red: oklch(65% 0.22 25); /* Salmon Neon */
+	--pop-vermilion: oklch(70% 0.2 35); /* Coral Neon */
+	--pop-orange: oklch(75% 0.18 50); /* Tangerine Glow */
+	--pop-amber: oklch(85% 0.16 70); /* Marigold Glow */
+	--pop-yellow: oklch(92% 0.15 90); /* Lemon Glow */
+	--pop-lime: oklch(85% 0.18 130); /* Key Lime Glow */
+	--pop-green: oklch(70% 0.18 150); /* Matrix Green */
+	--pop-mint: oklch(80% 0.14 170); /* Ice Mint */
+	--pop-teal: oklch(75% 0.14 190); /* Aqua Glow */
+	--pop-cyan: oklch(80% 0.14 220); /* Cyan Neon */
+	--pop-sky: oklch(75% 0.16 250); /* Sky Neon */
+	--pop-blue: oklch(65% 0.2 270); /* Dodger Neon */
+	--pop-indigo: oklch(65% 0.2 290); /* Periwinkle Neon */
+	--pop-purple: oklch(70% 0.22 320); /* Violet Neon */
+	--pop-pink: oklch(70% 0.22 340); /* Magenta Neon */
+}
+
+@theme {
+	--color-red: var(--pop-red);
+	--color-vermilion: var(--pop-vermilion);
+	--color-orange: var(--pop-orange);
+	--color-amber: var(--pop-amber);
+	--color-yellow: var(--pop-yellow);
+	--color-lime: var(--pop-lime);
+	--color-green: var(--pop-green);
+	--color-mint: var(--pop-mint);
+	--color-teal: var(--pop-teal);
+	--color-cyan: var(--pop-cyan);
+	--color-sky: var(--pop-sky);
+	--color-blue: var(--pop-blue);
+	--color-indigo: var(--pop-indigo);
+	--color-purple: var(--pop-purple);
+	--color-pink: var(--pop-pink);
+}
+
+@theme {
+	--shadow-2:
+		0 0 2px color-mix(in oklch, var(--color-label-1), transparent 88%),
+		0 1px 2px color-mix(in oklch, var(--color-label-1), transparent 80%);
+
+	--shadow-4:
+		0 0 2px color-mix(in oklch, var(--color-label-1), transparent 88%),
+		0 2px 4px color-mix(in oklch, var(--color-label-1), transparent 80%);
+
+	--shadow-8:
+		0 0 2px color-mix(in oklch, var(--color-label-1), transparent 88%),
+		0 4px 8px color-mix(in oklch, var(--color-label-1), transparent 80%);
+
+	--shadow-16:
+		0 0 2px color-mix(in oklch, var(--color-label-1), transparent 88%),
+		0 8px 16px color-mix(in oklch, var(--color-label-1), transparent 80%);
+
+	--shadow-64:
+		0 0 8px color-mix(in oklch, var(--color-label-1), transparent 88%),
+		0 32px 64px color-mix(in oklch, var(--color-label-1), transparent 80%);
+}
+
+.dark {
+	--shadow-2: 0 1px 2px 0 oklch(0 0 0 / 0.4);
+	--shadow-4: 0 2px 4px 0 oklch(0 0 0 / 0.4);
+	--shadow-8: 0 4px 8px 0 oklch(0 0 0 / 0.45);
+	--shadow-16: 0 8px 16px 0 oklch(0 0 0 / 0.5);
+	--shadow-64: 0 32px 64px 0 oklch(0 0 0 / 0.6);
+}
